@@ -1,4 +1,3 @@
-# Spoken-Grammar-Scoring
 # Spoken Grammar Scoring
 
 A CPU-first PyTorch pipeline that predicts a continuous grammar score on the original 1–5 scale. Training uses the supplied labeled clips and a saved validation split. Inference accepts the supplied unlabeled manifest or the saved labeled holdout.
